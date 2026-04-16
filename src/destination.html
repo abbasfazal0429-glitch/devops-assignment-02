@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Tourism — Destination</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="./index.html" aria-label="Go to Home">
+          <strong>Local Tourism</strong>
+          <span>Discover nearby places • plan • visit</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="./index.html">Home</a>
+          <a href="./destination.html" aria-current="page">Destination</a>
+          <a href="./packages.html">Packages</a>
+          <a href="./gallery.html">Gallery</a>
+          <a href="./contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="card">
+          <h1>Destination overview</h1>
+          <p>
+            Welcome to <strong>Rivermist District</strong>—a compact region with scenic parks, historic streets, and
+            vibrant weekend markets. It’s easy to explore in 1–2 days and works great for families or small groups.
+          </p>
+        </div>
+
+        <div class="grid-3" style="margin-top: 14px">
+          <div class="card">
+            <h2>Best time to visit</h2>
+            <p>October to March for mild weather. Early mornings and late afternoons are ideal for outdoor spots.</p>
+            <ul class="list">
+              <li>
+                <strong>Morning</strong>
+                <div class="meta">Parks + viewpoints (cooler temperatures)</div>
+              </li>
+              <li>
+                <strong>Evening</strong>
+                <div class="meta">Markets + cafés (golden hour)</div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h2>Top attractions</h2>
+            <p>Shortlist of must-see locations for a quick itinerary.</p>
+            <ul class="list">
+              <li>
+                <strong>Old Town Walk</strong>
+                <div class="meta">Heritage streets, murals, and local snacks</div>
+              </li>
+              <li>
+                <strong>Skyline Viewpoint</strong>
+                <div class="meta">Sunset photos and easy trail access</div>
+              </li>
+              <li>
+                <strong>Riverside Park</strong>
+                <div class="meta">Picnic spots, cycling track, and playground</div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h2>Travel tips</h2>
+            <p>Simple tips to keep your trip smooth and budget-friendly.</p>
+            <ul class="list">
+              <li>
+                <strong>Transport</strong>
+                <div class="meta">Ride-hailing + short walks cover most areas</div>
+              </li>
+              <li>
+                <strong>Budget</strong>
+                <div class="meta">Many attractions are free; guided tours optional</div>
+              </li>
+              <li>
+                <strong>What to pack</strong>
+                <div class="meta">Water bottle, light jacket, comfy shoes</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">© <span id="year"></span> Local Tourism Promotion Website</div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+

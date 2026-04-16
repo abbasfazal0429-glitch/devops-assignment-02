@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Tourism — Packages</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="./index.html" aria-label="Go to Home">
+          <strong>Local Tourism</strong>
+          <span>Discover nearby places • plan • visit</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="./index.html">Home</a>
+          <a href="./destination.html">Destination</a>
+          <a href="./packages.html" aria-current="page">Packages</a>
+          <a href="./gallery.html">Gallery</a>
+          <a href="./contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="card">
+          <h1>Packages</h1>
+          <p>
+            Choose from ready-made itineraries. Each package includes a simple schedule plus key stops and suggested
+            timing.
+          </p>
+        </div>
+
+        <div class="grid-3" style="margin-top: 14px">
+          <div class="card">
+            <h2>Package A — One-Day Explorer</h2>
+            <p class="meta">Perfect for a quick weekend visit.</p>
+            <ul class="list">
+              <li>
+                <strong>09:00</strong>
+                <div class="meta">Old Town Walk + breakfast</div>
+              </li>
+              <li>
+                <strong>12:30</strong>
+                <div class="meta">Museum stop + lunch</div>
+              </li>
+              <li>
+                <strong>17:30</strong>
+                <div class="meta">Skyline Viewpoint (sunset)</div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h2>Package B — Family Fun</h2>
+            <p class="meta">Easy pace with parks and kid-friendly spots.</p>
+            <ul class="list">
+              <li>
+                <strong>10:00</strong>
+                <div class="meta">Riverside Park + cycling loop</div>
+              </li>
+              <li>
+                <strong>13:00</strong>
+                <div class="meta">Picnic + playground</div>
+              </li>
+              <li>
+                <strong>19:00</strong>
+                <div class="meta">Weekend Market + desserts</div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h2>Package C — Culture & Food</h2>
+            <p class="meta">Local flavors and heritage highlights.</p>
+            <ul class="list">
+              <li>
+                <strong>11:00</strong>
+                <div class="meta">Heritage street tour + cafés</div>
+              </li>
+              <li>
+                <strong>15:00</strong>
+                <div class="meta">Craft shops + photo spots</div>
+              </li>
+              <li>
+                <strong>20:00</strong>
+                <div class="meta">Night market tasting trail</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">© <span id="year"></span> Local Tourism Promotion Website</div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+

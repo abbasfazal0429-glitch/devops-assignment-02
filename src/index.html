@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Tourism — Home</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="./index.html" aria-label="Go to Home">
+          <strong>Local Tourism</strong>
+          <span>Discover nearby places • plan • visit</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="./index.html" aria-current="page">Home</a>
+          <a href="./destination.html">Destination</a>
+          <a href="./packages.html">Packages</a>
+          <a href="./gallery.html">Gallery</a>
+          <a href="./contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="card">
+            <h1>Explore your next weekend escape</h1>
+            <p>
+              A simple, fast static website built with Parcel and packaged into a Docker image for easy deployment.
+              Discover attractions, curated packages, and highlights from recent events.
+            </p>
+            <div class="cta-row">
+              <a class="btn primary" href="./destination.html">See the destination</a>
+              <a class="btn" href="./packages.html">Browse packages</a>
+            </div>
+            <div class="badge-row" aria-label="Highlights">
+              <span class="badge">Family-friendly</span>
+              <span class="badge">Food & culture</span>
+              <span class="badge">Nature trails</span>
+              <span class="badge">Guided tours</span>
+            </div>
+          </div>
+
+          <aside class="card" aria-label="Quick stats">
+            <h2>Today’s highlights</h2>
+            <div class="grid-3" style="margin-top: 10px">
+              <div class="kpi">
+                <strong>5</strong>
+                <span>featured spots</span>
+              </div>
+              <div class="kpi">
+                <strong>3</strong>
+                <span>packages</span>
+              </div>
+              <div class="kpi">
+                <strong>24/7</strong>
+                <span>self-guided info</span>
+              </div>
+            </div>
+            <ul class="list">
+              <li>
+                <strong>Weekend Market</strong>
+                <div class="meta">Sat • Local crafts • Street food</div>
+              </li>
+              <li>
+                <strong>Sunset Viewpoint Walk</strong>
+                <div class="meta">Daily • 60–90 min • Easy trail</div>
+              </li>
+              <li>
+                <strong>Museum Night</strong>
+                <div class="meta">Fri • Extended hours • Guided exhibits</div>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="grid-3">
+            <div class="card">
+              <h3>What you’ll find</h3>
+              <p>Attractions, travel info, and practical tips to help you plan quickly.</p>
+              <ul class="list">
+                <li>
+                  <strong>Landmarks</strong>
+                  <div class="meta">Historic sites, museums, and viewpoints</div>
+                </li>
+                <li>
+                  <strong>Food</strong>
+                  <div class="meta">Local dishes, cafés, and night markets</div>
+                </li>
+                <li>
+                  <strong>Nature</strong>
+                  <div class="meta">Parks, trails, and picnic areas</div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3>Getting around</h3>
+              <p>Simple routes and recommended times for a smooth visit.</p>
+              <ul class="list">
+                <li>
+                  <strong>Best season</strong>
+                  <div class="meta">Oct–Mar (mild weather)</div>
+                </li>
+                <li>
+                  <strong>Transport</strong>
+                  <div class="meta">Ride-hailing, bus routes, and walkable areas</div>
+                </li>
+                <li>
+                  <strong>Budget</strong>
+                  <div class="meta">Free attractions + paid guided tours</div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3>Built for DevOps workflow</h3>
+              <p>Feature branches, PR reviews, and Docker images for consistent builds.</p>
+              <ul class="list">
+                <li>
+                  <strong>Parcel</strong>
+                  <div class="meta">Fast build pipeline for static assets</div>
+                </li>
+                <li>
+                  <strong>Docker</strong>
+                  <div class="meta">Reproducible build and runtime environment</div>
+                </li>
+                <li>
+                  <strong>Branch protection</strong>
+                  <div class="meta">PR approvals required before merging</div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div>© <span id="year"></span> Local Tourism Promotion Website</div>
+        <div style="margin-top: 6px">Built as a static site with Parcel, then served via Nginx in Docker.</div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Tourism — Contact</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="./index.html" aria-label="Go to Home">
+          <strong>Local Tourism</strong>
+          <span>Discover nearby places • plan • visit</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="./index.html">Home</a>
+          <a href="./destination.html">Destination</a>
+          <a href="./packages.html">Packages</a>
+          <a href="./gallery.html">Gallery</a>
+          <a href="./contact.html" aria-current="page">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="grid-3">
+          <div class="card" style="grid-column: span 2">
+            <h1>Contact</h1>
+            <p>For tourism questions and feedback, reach us using the channels below.</p>
+            <ul class="list">
+              <li>
+                <strong>Email</strong>
+                <div class="meta">info@local-tourism.example</div>
+              </li>
+              <li>
+                <strong>Phone</strong>
+                <div class="meta">+000 000 0000</div>
+              </li>
+              <li>
+                <strong>Office hours</strong>
+                <div class="meta">Mon–Fri • 9:00–17:00</div>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="card">
+            <h2>Social</h2>
+            <p>Follow for updates on events and new packages.</p>
+            <ul class="list">
+              <li>
+                <strong>Instagram</strong>
+                <div class="meta">@localtourism</div>
+              </li>
+              <li>
+                <strong>X</strong>
+                <div class="meta">@localtourism</div>
+              </li>
+              <li>
+                <strong>Facebook</strong>
+                <div class="meta">Local Tourism Promotion</div>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">© <span id="year"></span> Local Tourism Promotion Website</div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+

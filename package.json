@@ -1,0 +1,15 @@
+{
+  "name": "local-tourism-promotion-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Local Tourism Promotion Website (DevOps Fundamentals Assignment 02)",
+  "scripts": {
+    "dev": "parcel src/index.html",
+    "build": "parcel build src/index.html --dist-dir dist --public-url ./",
+    "clean": "rmdir /s /q dist .parcel-cache 2>nul || exit 0"
+  },
+  "devDependencies": {
+    "parcel": "^2.13.3"
+  }
+}
+

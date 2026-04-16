@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.parcel-cache/
+.git/
+.github/
+
+.DS_Store
+Thumbs.db
+.vscode/
+
